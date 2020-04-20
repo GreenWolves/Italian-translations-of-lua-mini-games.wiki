@@ -47,6 +47,7 @@ Dopodiché toccherà all'interrogato scegliere tra obbligo o verità.
 * "Di che marca è il telefono che usi attualmente?"
 * "Chi ti sta più antipatico tra i presenti?"
 * "Se dovessi scegliere, quale sarebbe la tua fur preferita su Transformice?"
+Nota: queste frasi sono della versione family_fiendly.lua, le quali sono le uniche cose che differiscono fra le 2 versioni.
 
 Ovviamente è meglio se le scrivete voi le domande visto che è possibile che esca più di una volta di seguito la stessa domanda, se casuale.
 Basta che gli obblighi e le verità **siano fattibili in una tempistica decente e che non vadano in conflitto con le regole della Tribe e di Transformice in sé e per sé**.
