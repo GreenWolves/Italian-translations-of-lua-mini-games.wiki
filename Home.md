@@ -1,1 +1,1 @@
-Welcome to the Italian-translation-of-Truth-or-Dare-Transformice-Game wiki!
+Benvenuto/a nella wiki! Nella barra a destra trovi tutti gli articoli dei vari minigame.
