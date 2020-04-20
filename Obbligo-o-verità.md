@@ -75,8 +75,3 @@ Per gli obblighi è più o meno la stessa cosa...
 ![](https://i.imgur.com/EOPUDys.png)
 
 (Purtroppo non riesco a mettere delle penitenze nel caso non vorreste fare l'obbligo.)
-
-
-**NOTA: Sia l'adattamento ché questa guida non sono state fatte da me, tanto meno il LUA originale, di seguito vi elenco i contributori:**
-* [Topic originale](https://atelier801.com/topic?f=722661&t=925812)
-* Traduttore: [Atelier801 Forum](https://atelier801.com/profile?pr=Themiachale%230000) | [Github](https://github.com/xMikyciao)
