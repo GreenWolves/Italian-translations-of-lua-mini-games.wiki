@@ -10,6 +10,7 @@ La mappa del minigioco non sarà casuale, sarà una mappa creata dal sottoscritt
 ![screenshot della mappa](https://i.imgur.com/Fc3U2M7.png)
 
 Se non riuscite ad entrare nella room prima che inizi la partita, **non dovete aspettare il prossimo giro!** Basta scrivere in chat "**!join**"
+
 ![](https://i.imgur.com/ybKzrYX.png)
 
 Dopo che il gioco sarà iniziato, **a turno**, ognuno viene scelto casualmente per fare "l'interrogatore" (Ognuno viene scelto **solo** una volta per giro, un giro finisce quando tutti hanno fatto un round da interrogatore) e potrà scegliere se chiedere l'obbligo o la verità ad una persona casuale, o ad una persona a sua scelta.
@@ -18,10 +19,13 @@ Dopo che il gioco sarà iniziato, **a turno**, ognuno viene scelto casualmente p
 
 ### Ricordatevi
 Mettete la maiuscola ed il tag o potrebbe darvi che il nome da voi cercato non sia nella stanza.
+
 ![Non c'è nessuno con quel nome. Digita l'esatto username dell'utente a cui vuoi fare la domanda. | Textbox | Invia](https://i.imgur.com/BBU03YV.png)
+
 Dopodiché toccherà all'interrogato scegliere tra obbligo o verità.
 
 (Purtroppo non si può cambiare i pulsanti quindi ho dovuto riadattare la domanda così.)
+
 ![Hey, ti hanno scelto! Preferisci verità? Se clicchi 'no', sceglierai obbligo.](https://i.imgur.com/DHC0B6a.png)
 
 ## Verità e obblighi casuali
