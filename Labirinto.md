@@ -1,5 +1,5 @@
 ![Labirinto](https://i.imgur.com/k3ER7ua.png)
-***
+
 Eccoci qui, con un nuovo minigame creato dal sottoscritto.
 
 Anche se il minigame mostrerebbe come creatore della stanza #Module ed il codice della mappa sia @0 (Perché totalmente casuale) ho deciso di oscurarli comunque.
